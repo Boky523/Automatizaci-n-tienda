@@ -45,6 +45,8 @@ tasks.withType(JavaCompile).configureEach {
 }
 
 test {
+    finalizedBy(aggregate)
+    outputs.upToDateWhen { false }
     useJUnitPlatform()
     systemProperty 'cucumber.filter.tags', System.getProperty('cucumber.filter.tags', '')
     testLogging {
