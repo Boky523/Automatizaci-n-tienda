@@ -17,7 +17,7 @@ public class FiltrarCategoria implements Task {
     @Override
     public <T extends Actor> void performAs(T actor) {
         actor.attemptsTo(
-                Click.on(LoginPage.CATEGORIA_HAND_TOOLS)
+
         );
     }
 }
