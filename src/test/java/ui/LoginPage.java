@@ -22,4 +22,10 @@ public class LoginPage {
 
     public static final Target ENLACE_REGISTRARSE = Target.the("Boton de registra usuario")
             .locatedBy("[data-test='register-link']");
+
+    public static final Target Selec_Filtro_Ordenar = Target.the("Select para ordenar")
+            .located(By.cssSelector("[data-test='sort']"));
+
+    public static final Target Selec_Filtro_MenorMayor = Target.the("opción ordenar por precio de menor a mayor")
+            .locatedBy("//option[@value='price,asc']");
 }

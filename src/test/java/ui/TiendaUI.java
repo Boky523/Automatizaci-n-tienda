@@ -31,4 +31,13 @@ public class TiendaUI {
 
     public static final Target TOTAL_CARRITO = Target.the("Total del carrito")
             .located(By.cssSelector("[data-test='cart-total']"));
+
+    public static final Target CONTENEDOR_ORDENADO = Target.the("contenedor de productos ordenados")
+            .locatedBy("//div[@data-test='sorting_completed']");
+
+    public static final Target PRIMER_PRECIO = Target.the("precio del primer producto")
+            .locatedBy("(//div[@data-test='sorting_completed']//span[@data-test='product-price'])[1]");
+
+    public static final Target ULTIMO_PRECIO = Target.the("precio del último producto")
+            .locatedBy("(//div[@data-test='sorting_completed']//span[@data-test='product-price'])[last()]");
 }

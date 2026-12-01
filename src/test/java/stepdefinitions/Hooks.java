@@ -10,6 +10,7 @@ public class Hooks {
     @Before
     public void prepararEscenario() {
         OnStage.setTheStage(new OnlineCast());
+        OnStage.theActorCalled("Comprador");
     }
 
     @After

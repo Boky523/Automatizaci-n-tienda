@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><testsuite errors="1" failures="0" name="Validar el funcionamiento de los filtros" skipped="0" tests="1" time="0.12" timestamp="2026-12-01 02:00:50"><testcase name="Filtrar los productos"><error type="java.lang.NullPointerException"/><system-err>null&#13;
+com.google.common.base.Preconditions.checkNotNull(Preconditions.java:906)&#13;
+stepdefinitions.FiltradoStepDefinitions.Elusuarioseencuentraenlapaginaprincipal(FiltradoStepDefinitions.java:24)&#13;
+✽.El usuario se encuentra en la pagina principal(classpath:features/Filtro.feature:5)&#13;
+</system-err></testcase></testsuite>
